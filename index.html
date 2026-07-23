@@ -9,6 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4W23MJ2X8Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-4W23MJ2X8Y");
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -25,6 +33,7 @@
       </nav>
     </div>
   </header>
+
 
   <main id="top">
     <section class="hero container">
@@ -70,195 +79,3 @@
           <a class="button ghost" href="mailto:houk@berkeley.edu">Email me</a>
         </div>
       </div>
-      <div class="hero-figure" aria-label="Profile image">
-        <img src="assets/img/profile.jpg" alt="Kaihua (William) Hou portrait">
-      </div>
-    </section>
-
-    <section id="news" class="section container">
-      <div class="section-head">
-        <p class="eyebrow">News</p>
-        <h2>Recent updates</h2>
-      </div>
-      <ul class="news-list">
-        <li>
-          <span class="news-date">Spring 2026</span>
-          <p>New pre-print! <a href="https://arxiv.org/abs/2605.16410" target="_blank" rel="noreferrer">Test-Time Hinting for Black-Box Vision-Language Models</a></p>
-        </li>
-        <li>
-          <span class="news-date">Spring 2026</span>
-          <p>I am starting a research internship at Alibaba DAMO Academy until fall!</p>
-        </li>
-      </ul>
-    </section>
-
-    <section id="about" class="section container">
-      <div class="section-head">
-        <p class="eyebrow">About</p>
-        <h2>Research with practical impact</h2>
-      </div>
-      <div class="split-text">
-        <p>
-          I am fortunate to be advised by <a href="https://vcresearch.berkeley.edu/faculty/ahmed-alaa" target="_blank" rel="noreferrer">Ahmed Alaa</a> 
-          and <a href="https://profiles.ucsf.edu/geoffrey.tison" target="_blank" rel="noreferrer">Geoff Tison</a> at UC Berkeley & UCSF. 
-          Previously, I have recieved my B.S. in Computer Science at Johns Hopkins University, where I was advised by 
-          <a href="https://malonecenter.jhu.edu/people/jithin-yohannan/" target="_blank" rel="noreferrer">Jithin Yohannan</a> 
-          and <a href="https://mathiasunberath.github.io/" target="_blank" rel="noreferrer">Mathias Unberath</a>. 
-          During my undergraduate studies, I have also had the pleasure to work with 
-          <a href="https://people.eecs.berkeley.edu/~emmapierson/" target="_blank" rel="noreferrer">Emma Pierson</a> and 
-          <a href="https://people.csail.mit.edu/guttag/" target="_blank" rel="noreferrer">John Guttag</a> as 
-          a research assistant at Massachusetts Institute of Technology.
-        </p>
-        <p>
-          <strong>Focus:</strong> robust and equitable machine learning in healthcare, with a strong emphasis
-          on model reliability, representation quality, and transparent evaluation.
-        </p>
-      </div>
-    </section>
-
-    <section id="roadmap" class="section container">
-      <div class="section-head">
-        <p class="eyebrow">Roadmap</p>
-        <h2>Path so far</h2>
-      </div>
-      <div class="roadmap-wrap">
-        <div class="roadmap-edu">
-          <div class="roadmap-item" style="left: 24%;">
-            <h3>Johns Hopkins University</h3>
-            <p>2019 ~ 2023</p>
-          </div>
-          <div class="roadmap-item" style="left: 71%;">
-            <h3>UC Berkeley &amp; UCSF</h3>
-            <p>2023 ~ 2028</p>
-          </div>
-        </div>
-        <svg class="roadmap-curve" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M 0 100 C 80 100, 120 25, 250 45 C 380 65, 380 180, 500 155 C 620 130, 630 30, 760 55 C 890 80, 920 170, 1000 145" />
-        </svg>
-        <div class="roadmap-years">
-          <span style="left: 3%">2019</span>
-          <span style="left: 13.4%">2020</span>
-          <span style="left: 23.9%">2021</span>
-          <span style="left: 34.3%">2022</span>
-          <span style="left: 44.8%">2023</span>
-          <span style="left: 55.2%">2024</span>
-          <span style="left: 65.7%">2025</span>
-          <span style="left: 76.1%">2026</span>
-          <span style="left: 86.6%">2027</span>
-          <span style="left: 97%">2028</span>
-        </div>
-        <div class="roadmap-work">
-          <div class="roadmap-item" style="left: 39%;">
-            <h3>Massachusetts Institute of Technology</h3>
-            <p>Summer 2022</p>
-          </div>
-          <div class="roadmap-item" style="left: 70%;">
-            <h3>Amazon</h3>
-            <p>Summer 2025</p>
-          </div>
-          <div class="roadmap-item" style="left: 80%;">
-            <h3>Alibaba</h3>
-            <p>Summer 2026</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="publications" class="section container">
-      <div class="section-head">
-        <p class="eyebrow">Publications</p>
-        <h2>Selected work</h2>
-      </div>
-      <ol class="publication-list">
-        <li>
-          <article>
-            <h3>Test-Time Hinting for Black-Box Vision-Language Models</h3>
-            <p>arXiv preprint · 2026</p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2605.16410" target="_blank" rel="noreferrer">paper</a>
-              <a href="https://github.com/AlaaLab/test-time-hinting" target="_blank" rel="noreferrer">code</a>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article>
-            <h3>ReasonEdit: Editing Vision-Language Models using Human Reasoning</h3>
-            <p>ICML · 2026</p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2602.02408" target="_blank" rel="noreferrer">paper</a>
-              <a href="https://github.com/JiaxingQiu/reasonedit" target="_blank" rel="noreferrer">code</a>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article>
-            <h3>Quantifying disparities in intimate partner violence: a machine learning method to correct for underreporting</h3>
-            <p>npj Women’s Health · 2024</p>
-            <div class="pub-links">
-              <a href="https://www.nature.com/articles/s44294-024-00011-5" target="_blank" rel="noreferrer">paper</a>
-              <a href="https://github.com/epierson9/invisible-conditions" target="_blank" rel="noreferrer">code</a>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article>
-            <h3>Coarse race data conceals disparities in clinical risk score performance</h3>
-            <p>MLHC · 2023</p>
-            <p class="pub-note"><strong>Best Findings Paper (Honorable Mention)</strong></p>
-            <div class="pub-links">
-              <a href="https://arxiv.org/abs/2304.09270" target="_blank" rel="noreferrer">paper</a>
-              <a href="https://github.com/rmovva/granular-race-disparities_MLHC23" target="_blank" rel="noreferrer">code</a>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article>
-            <h3>Predicting Visual Field Worsening with Longitudinal OCT Data Using a Gated Transformer Network</h3>
-            <p>AAAI / Ophthalmology · 2023</p>
-            <div class="pub-links">
-              <a href="https://doi.org/10.1016/j.ophtha.2023.03.019" target="_blank" rel="noreferrer">paper</a>
-              <a href="assets/docs/predict_vf_from_oct.jpg" target="_blank" rel="noreferrer">poster</a>
-            </div>
-          </article>
-        </li>
-        <li>
-          <article>
-            <h3>A Deep Learning Model Incorporating Spatial and Temporal Information Detects Visual Field Worsening</h3>
-            <p>Scientific Reports · 2023</p>
-            <div class="pub-links">
-              <a href="https://www.nature.com/articles/s41598-023-28003-6" target="_blank" rel="noreferrer">paper</a>
-            </div>
-          </article>
-        </li>
-      </ol>
-    </section>
-  </main>
-
-  <footer class="site-footer container">
-    <p>© <span id="year"></span> Kaihua Hou</p>
-    <a href="after-hours.html" class="ghost-link">after-hours</a>
-  </footer>
-
-  <!-- <aside class="chat-float" aria-label="Mini assistant">
-    <button id="chat-pill" class="chat-pill" type="button" aria-expanded="false" aria-controls="chat-panel">
-      Ask about my work
-    </button>
-    <div id="chat-panel" class="chat-panel" hidden>
-      <div class="chat-panel-head">
-        <p>Mini assistant</p>
-        <button id="chat-minimize" class="chat-minimize" type="button" aria-label="Minimize assistant">-</button>
-      </div>
-      <div id="chat-log" class="chat-log">
-        <div class="msg bot">Hi, I can answer questions about William’s research, publications, and contact details.</div>
-      </div>
-      <form id="chat-form" class="chat-form">
-        <label class="sr-only" for="chat-input">Ask a question</label>
-        <input id="chat-input" name="q" type="text" placeholder="Ask about research, papers, or contact..." autocomplete="off" required>
-        <button type="submit" class="button primary">Ask</button>
-      </form>
-    </div>
-  </aside> -->
-
-  <script src="script.js"></script>
-</body>
-</html>
