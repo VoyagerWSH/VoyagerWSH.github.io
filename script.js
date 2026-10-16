@@ -50,12 +50,12 @@ const profileFacts = {
   name: "Kaihua (William) Hou",
   role: "PhD student at UC Berkeley and UCSF in Computational Precision Health",
   focus:
-    "trustworthy and equitable machine learning for clinical decision-making, including clinical text and representation learning",
+    "robust and equitable machine learning in healthcare, with an emphasis on model reliability, representation quality, and AI systems that can reason and assist in clinical workflows",
   advisors: "Ahmed Alaa and Geoff Tison",
   education: "BS in Computer Science from Johns Hopkins University",
-  email: "houk@berkeley.edu, kaihua.hou@ucsf.edu",
+  email: "houk@berkeley.edu",
   publications:
-    "Selected publications include work in npj Women's Health, ML4H, Ophthalmology, and Scientific Reports."
+    "Publications include ReasonEdit at ICML 2026 and work in npj Women's Health, MLHC, Ophthalmology, and Scientific Reports. Test-Time Hinting, Diagnosis by Composition, and AI-Enabled Prediction of Incident Heart Failure from Echocardiographic Video are under review in 2026."
 };
 
 function simulateLocalAnswer(question) {
