@@ -55,7 +55,7 @@ const profileFacts = {
   education: "BS in Computer Science from Johns Hopkins University",
   email: "houk@berkeley.edu",
   publications:
-    "Publications include ReasonEdit at ICML 2026 and work in npj Women's Health, MLHC, Ophthalmology, and Scientific Reports. Test-Time Hinting, Diagnosis by Composition, and AI-Enabled Prediction of Incident Heart Failure from Echocardiographic Video are under review in 2026."
+    "Publications include ReasonEdit at ICML 2026 and work in npj Women's Health, MLHC, Ophthalmology, and Scientific Reports. Test-Time Hinting and Diagnosis by Composition are arXiv preprints under review in 2026; AI-Enabled Prediction of Incident Heart Failure from Echocardiographic Video is also under review."
 };
 
 function simulateLocalAnswer(question) {
