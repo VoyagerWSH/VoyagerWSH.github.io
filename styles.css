@@ -66,9 +66,19 @@ a {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   text-decoration: none;
   letter-spacing: -0.02em;
   font-weight: 600;
+  white-space: nowrap;
+}
+
+.brand-icon {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
 }
 
 .site-nav {
